@@ -1,0 +1,13 @@
+{
+    "files.associations": {
+        "array": "c",
+        "string": "c",
+        "string_view": "c",
+        "random": "c",
+        "ASDAS.C": "cpp",
+        "ekran.h": "c",
+        "stdio.h": "c",
+        "esp_err.h": "c",
+        "onewire.h": "c"
+    }
+}
